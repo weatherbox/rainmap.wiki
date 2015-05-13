@@ -6,7 +6,7 @@ http://www.jma.go.jp/jp/highresorad/
 
 # data
 ```
-original WMTS(Web Map Tile Service)
+equirectangular projection (正距円筒図法) L.Projection.LonLat
 
 origin: 100°E 61°N
 
@@ -19,7 +19,6 @@ zoom: 2,4,6
 tile size: 256px
 ```
 
-- [ ] 投射法調べる
 
 ref. http://www.jma.go.jp/jp/highresorad/table/jquery.jmanowcast.properties.xml
 
