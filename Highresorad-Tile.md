@@ -5,7 +5,7 @@ http://www.jma.go.jp/jp/highresorad/
 
 
 # data
-
+```
 original WMTS(Web Map Tile Service)
 
 origin: 100°E 61°N
@@ -17,6 +17,7 @@ bounds:
 zoom: 2,4,6
 
 tile size: 256px
+```
 
 ref. http://www.jma.go.jp/jp/highresorad/table/jquery.jmanowcast.properties.xml
 
