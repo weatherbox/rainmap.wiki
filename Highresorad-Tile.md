@@ -19,6 +19,8 @@ zoom: 2,4,6
 tile size: 256px
 ```
 
+[ ]投射法調べる
+
 ref. http://www.jma.go.jp/jp/highresorad/table/jquery.jmanowcast.properties.xml
 
 # url
