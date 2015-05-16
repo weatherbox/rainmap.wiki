@@ -40,4 +40,16 @@ ex. http://www.jma.go.jp/jp/highresorad/highresorad_tile/HRKSNC/201505131635/201
 
 # L.TileLayer.JMANowcast
 
-leafletプラグインとして
+extends L.TileLayer
+
+getTileUrl()
+
+## override
+
+project to spherical mercator
+
++ _update
++ _tileShouldBeLoaded
++ _getTilePos
++ _getTileSize
++ _createTile
