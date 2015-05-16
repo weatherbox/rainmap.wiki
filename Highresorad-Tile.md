@@ -48,10 +48,4 @@ getTileUrl()
 
 project to spherical mercator
 
-+ _update
-+ _tileShouldBeLoaded
-+ _getTilePos
-+ _getTileSize
-+ _createTile
-
 [タイル計算](https://docs.google.com/spreadsheets/d/1zBlUaj4UyQX5yu0nsbENQ9bfLYQhaWFXevfBbYDaifI/edit?usp=sharing)
