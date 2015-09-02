@@ -11,9 +11,6 @@
 http://database.rish.kyoto-u.ac.jp/arch/jmadata/synthetic-original.html
 
 # データ
-
-Section.7
-
 1 data = 8 bit
 
-ランレングス圧縮
+ランレングス圧縮　http://www.nco.ncep.noaa.gov/pmb/docs/grib2/grib2_temp5-200.shtml
