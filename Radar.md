@@ -14,3 +14,6 @@ http://database.rish.kyoto-u.ac.jp/arch/jmadata/synthetic-original.html
 1 data = 8 bit
 
 ランレングス圧縮　http://www.nco.ncep.noaa.gov/pmb/docs/grib2/grib2_temp5-200.shtml
+
+1°x1° = 80 * 120 = 9600 points
+
