@@ -17,3 +17,7 @@ http://database.rish.kyoto-u.ac.jp/arch/jmadata/synthetic-original.html
 
 1°x1° = 80 * 120 = 9600 points
 
+# wgrib2
+
+使い方  
+http://fujin.geo.kyushu-u.ac.jp/~hayasaki/Linux_tips/how2use_wgrib2
