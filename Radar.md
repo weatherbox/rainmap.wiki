@@ -24,4 +24,4 @@ http://fujin.geo.kyushu-u.ac.jp/~hayasaki/Linux_tips/how2use_wgrib2
 
     wgrib2 Z__C_RJTD_20150821130000_RDR_JMAGPV_Ggis1km_Prr10lv_ANAL_grib2.bin -order we:ns -no_header -ieee out.bin
 
--> 33MB!
+-> 33MB 4byte * 2560 * 3360
