@@ -25,3 +25,8 @@ http://fujin.geo.kyushu-u.ac.jp/~hayasaki/Linux_tips/how2use_wgrib2
     wgrib2 Z__C_RJTD_20150821130000_RDR_JMAGPV_Ggis1km_Prr10lv_ANAL_grib2.bin -order we:ns -no_header -ieee out.bin
 
 -> 33MB 4byte * 2560 * 3360
+
+# Run Length Encoding
+
+配信資料に関する技術情報 (気象編) 第 108 号 補足資料その２  
+http://www.data.jma.go.jp/add/suishin/jyouhou/pdf/108.pdf
