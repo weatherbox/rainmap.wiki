@@ -30,3 +30,7 @@ http://fujin.geo.kyushu-u.ac.jp/~hayasaki/Linux_tips/how2use_wgrib2
 
 配信資料に関する技術情報 (気象編) 第 108 号 補足資料その２  
 http://www.data.jma.go.jp/add/suishin/jyouhou/pdf/108.pdf
+
+# Node Binary
+
+Uint8Array
