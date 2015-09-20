@@ -13,7 +13,7 @@ http://database.rish.kyoto-u.ac.jp/arch/jmadata/synthetic-original.html
 # データ
 1 data = 8 bit
 
-ランレングス圧縮　http://www.nco.ncep.noaa.gov/pmb/docs/grib2/grib2_temp5-200.shtml
+ランレングス圧縮
 
 1°x1° = 80 * 120 = 9600 points
 
@@ -26,11 +26,13 @@ http://fujin.geo.kyushu-u.ac.jp/~hayasaki/Linux_tips/how2use_wgrib2
 
 -> 33MB 4byte * 2560 * 3360
 
+
+# Level Values Packing (5.200)
+http://www.nco.ncep.noaa.gov/pmb/docs/grib2/grib2_temp5-200.shtml
+
 # Run Length Encoding
 
 配信資料に関する技術情報 (気象編) 第 108 号 補足資料その２  
 http://www.data.jma.go.jp/add/suishin/jyouhou/pdf/108.pdf
 
-# Node Binary
 
-Uint8Array
